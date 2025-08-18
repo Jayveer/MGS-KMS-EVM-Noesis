@@ -4,7 +4,7 @@
 #include "mgs/motion/mar/mtcm.h"
 #include "noesis/plugin/pluginshare.h"
 
-#include "include/half/half.h"
+#include "include/openexr/IlmBase/Half/half.h"
 
 const double g_mgs2_PI = acos(-1);
 const float  g_mgs2_GAME_FRAMERATE = 30.0f;
