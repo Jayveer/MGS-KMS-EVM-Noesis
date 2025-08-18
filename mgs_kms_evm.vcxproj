@@ -29,26 +29,26 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
     <ConfigurationType>DynamicLibrary</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v142</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
     <ConfigurationType>DynamicLibrary</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
-    <PlatformToolset>v142</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>DynamicLibrary</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v142</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
     <ConfigurationType>DynamicLibrary</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
-    <PlatformToolset>v142</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
@@ -154,9 +154,7 @@
     <None Include="README.md" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="include\half\eLut.cpp" />
-    <ClCompile Include="include\half\half.cpp" />
-    <ClCompile Include="include\half\toFloat.cpp" />
+    <ClCompile Include="include\openexr\IlmBase\Half\half.cpp" />
     <ClCompile Include="mgs\model\evm\evm.cpp" />
     <ClCompile Include="mgs\texture\tri.cpp" />
     <ClCompile Include="mgs_kms_evm.cpp" />
@@ -166,12 +164,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="bone.h" />
-    <ClInclude Include="include\half\eLut.h" />
-    <ClInclude Include="include\half\half.h" />
-    <ClInclude Include="include\half\halfExport.h" />
-    <ClInclude Include="include\half\halfFunction.h" />
-    <ClInclude Include="include\half\halfLimits.h" />
-    <ClInclude Include="include\half\toFloat.h" />
+    <ClInclude Include="include\openexr\IlmBase\Half\half.h" />
     <ClInclude Include="mat.h" />
     <ClInclude Include="mgs\common\fileutil.h" />
     <ClInclude Include="mgs\common\util.h" />
